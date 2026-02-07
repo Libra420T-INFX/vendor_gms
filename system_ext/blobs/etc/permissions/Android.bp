@@ -1,0 +1,50 @@
+//
+//
+
+prebuilt_etc {
+    name: "com.google.android.apps.pixel.dcservice",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "com.google.android.apps.pixel.dcservice.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "google_ril",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "google-ril.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.google.android.mosey",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-com.google.android.mosey.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-google-se",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-google-se.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-satellite",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-satellite.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "vzw_mvs_permissions",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "vzw_mvs_permissions.xml",
+    filename_from_src: true,
+}

@@ -1,0 +1,16 @@
+//
+//
+
+prebuilt_etc {
+    name: "privapp-permissions-google",
+    sub_dir: "permissions",
+    src: "privapp-permissions-google.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp_allowlist_com.google.android.ext.services",
+    sub_dir: "permissions",
+    src: "privapp_allowlist_com.google.android.ext.services.xml",
+    filename_from_src: true,
+}

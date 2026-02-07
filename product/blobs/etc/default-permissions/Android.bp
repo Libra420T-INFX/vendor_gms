@@ -1,0 +1,106 @@
+//
+//
+
+prebuilt_etc {
+    name: "com.google.android.apps.pixel.subzero-pregrant",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "com.google.android.apps.pixel.subzero-pregrant.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_customizationbundle",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_customizationbundle.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_diagnostictool",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_diagnostictool.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_maestro",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_maestro.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_pixelsupport",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_pixelsupport.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_pixelweather",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_pixelweather.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_talkback",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_talkback.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_wallpapereffect",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_wallpapereffect.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-com.google.android.apps.pixel.agent",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-com.google.android.apps.pixel.agent.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-com.google.android.apps.pixel.psi",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-com.google.android.apps.pixel.psi.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-safetyhub",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-safetyhub.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-stargate",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-stargate.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default_permissions_allowlist",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions.xml",
+    filename_from_src: true,
+}
